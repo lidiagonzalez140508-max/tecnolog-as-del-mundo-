@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-image: url("imagenes/header.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+nav{
+    background-image: url("imagenes/nav.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+section{
+    background-image: url("imagenes/section.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    width: 70%;
+    float: left;
+    min-height: 350px;
+    padding: 15px;
+    color: white;
+}
+
+aside{
+    background-image: url("imagenes/aside.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    width: 25%;
+    float: right;
+    min-height: 350px;
+    padding: 15px;
+    color: white;
+}
+
+footer{
+    background-image: url("imagenes/footer.jpg.jpeg");
+    background-size: cover;
+    background-position: center;
+    clear: both;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
